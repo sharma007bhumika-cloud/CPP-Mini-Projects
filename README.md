@@ -2,7 +2,7 @@
 This repo contains my cp project
 C++ Mini Projects
 This repository contains a collection of basic C++ programs that I created while learning programming concepts. Each project covers different logic, control statements, and problem-solving techniques.
-📌 Projects Included
+Projects Included
 1. Calculator
 A simple calculator that performs:
 
@@ -61,7 +61,7 @@ Calculates total/percentage
 Displays grade based on score
 
 
-🛠️ Technologies Used
+ Technologies Used
 
 
 C++
@@ -73,7 +73,7 @@ VS Code / CodeBlocks / any IDE
 Git & GitHub
 
 
-🚀 How to Run
+How to Run
 
 
 Clone the repository:
@@ -94,6 +94,6 @@ Run:
 
 
 
-📚 Purpose
+Purpose
 This repository is for learning and practicing C++ basics, logic building, and understanding small projects.
 
